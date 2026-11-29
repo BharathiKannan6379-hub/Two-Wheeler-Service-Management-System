@@ -1,0 +1,146 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body{
+	 background-color: #f4f6fb;
+}
+.navbar {
+    width: 100%;
+    height: 100px;
+    background: #101d36;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #dce4f2;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #f5a623;
+    color: #101d36;
+    transform: translateY(-2px);
+}
+
+#form {
+    width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color:white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#form h2 {
+    color: #172554;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#form p {
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+#form a{
+	
+	text-decoration: none;
+	
+	
+}
+
+
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    width: 150px;
+    font-weight: 500;
+    color: #172554;
+}
+
+.input-group input {
+    flex: 1;
+    height:35px;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+}
+
+button {
+	margin-left:300px;
+	width:150px;
+    padding: 13px;
+    margin-top: 5px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+#success {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #dcfce7;
+    color: #166534;
+    border-left: 4px solid #22c55e;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#error {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-left: 4px solid #ef4444;
+    border-radius: 6px;
+    font-size: 14px;
+}

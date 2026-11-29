@@ -1,0 +1,159 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+	 background-color: #f4f6fb;
+}
+
+.navbar {
+    width: 100%;
+    height: 100px;
+    background: #101d36;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #dce4f2;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #f5a623;
+    color: #101d36;
+    transform: translateY(-2px);
+}
+
+#Job-Card {
+    width: 90%;
+    max-width: 800px;
+    margin: 45px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#Job-Card h2 {
+    text-align: center;
+    color: #101d36;
+    margin-bottom: 28px;
+    font-size: 24px;
+}
+
+#Job-Card form > div {
+    margin-bottom: 20px;
+}
+
+#Job-Card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #101d36;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+
+#Job-Card input,
+#Job-Card select,
+#Job-Card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background-color: #ffffff;
+    color: #101d36;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#Job-Card input:focus,
+#Job-Card select:focus,
+#Job-Card textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#Job-Card input[readonly] {
+    background-color: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+#Job-Card textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.alert-success {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #dcfce7;
+    color: #166534;
+    border-left: 4px solid #22c55e;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.alert-error {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-left: 4px solid #ef4444;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+#Job-Card button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#Job-Card button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+

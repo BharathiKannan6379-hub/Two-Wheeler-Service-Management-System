@@ -1,0 +1,127 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+	 background-color: #f4f6fb;
+}
+
+
+.navbar {
+    width: 100%;
+    height: 100px;
+    background: #101d36;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #dce4f2;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #f5a623;
+    color: #101d36;
+    transform: translateY(-2px);
+}
+
+.vehicles-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.vehicles-container h1 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.vehicles-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.vehicles-table thead {
+    background-color: #2563eb;
+    color: white;
+}
+
+.vehicles-table th {
+    padding: 17px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.vehicles-table td {
+    padding: 16px 20px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.vehicles-table tbody tr:hover {
+    background-color: #eff6ff;
+    transition: 0.3s;
+}
+
+.add-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 22px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.vehicles-container p {
+    color: #64748b;
+    padding: 20px 0;
+    font-size: 15px;
+}
+
+

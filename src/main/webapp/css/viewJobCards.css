@@ -1,0 +1,293 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body{
+	 background-color: #f4f6fb;
+}
+
+
+.navbar {
+    width: 100%;
+    height: 100px;
+    background: #101d36;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #dce4f2;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #f5a623;
+    color: #101d36;
+    transform: translateY(-2px);
+}
+
+
+.jobcards-container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 45px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.09);
+}
+
+.jobcards-container h2 {
+    font-size: 26px;
+    color: #1e293b;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.jobcards-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.jobcards-table thead {
+    background-color: #2563eb;
+    color: white;
+}
+
+.jobcards-table th {
+    padding: 16px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.jobcards-table td {
+    padding: 16px 14px;
+    font-size: 13px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.jobcards-table tbody tr:hover {
+    background-color: #eff6ff;
+    transition: 0.3s;
+}
+
+.jobcards-table td strong {
+    color: #1d4ed8;
+}
+
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge-received {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.badge-inprogress {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.badge-completed {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.badge-delivered {
+    background-color: #ede9fe;
+    color: #6d28d9;
+}
+
+.status-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-select {
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #334155;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.status-select:focus {
+    border-color: #2563eb;
+}
+
+
+.update-btn {
+    padding: 9px 13px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    background-color: #1d4ed8;
+}
+
+
+
+.jobcards-table td span:not(.badge) {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+.jobcard-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.jobcard-actions a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.jobcard-actions a:hover {
+    background-color: #1d4ed8;
+}
+
+.jobcard-actions a:last-child {
+    background-color: #475569;
+}
+
+.jobcard-actions a:last-child:hover {
+    background-color: #334155;
+}
+
+.jobcards-container p {
+    color: #64748b;
+    padding: 20px 0;
+}
+
+
+.search-box-container {
+    margin-bottom: 25px;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-form input {
+    width: 320px;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.search-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.search-btn {
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.clear-btn {
+    padding: 10px 16px;
+    background-color: #e2e8f0;
+    color: #475569;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.clear-btn:hover {
+    background-color: #cbd5e1;
+}
+
+
+.btn-bill {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #16a34a;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 8px;
+    transition: 0.2s;
+}
+
+.btn-bill:hover {
+    background-color: #15803d;
+}
